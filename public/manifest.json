@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "BrainStroms",
+  "name": "BrainStroms - Tic Tac Toe, Chess & Ludo",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +20,24 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#0ea5e9",
+  "background_color": "#f8fafc",
+  "orientation": "portrait-primary",
+  "categories": ["games", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Tic Tac Toe",
+      "short_name": "Tic Tac Toe",
+      "description": "Play Tic Tac Toe",
+      "url": "/?game=tictactoe",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Chess",
+      "short_name": "Chess",
+      "description": "Play Chess",
+      "url": "/?game=chess",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    }
+  ]
 }
