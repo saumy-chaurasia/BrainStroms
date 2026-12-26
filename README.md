@@ -7,8 +7,8 @@ neon-inspired interface, sound effects, music controls, and session stats.
 
 ## Games
 
-- **Tic Tac Toe** — Play against an AI with three difficulty levels or another
-  person. Includes move history, match results, and sound effects.
+- **Tic Tac Toe** — Play against another person or an AI with three difficulty
+  levels. Includes move history, match results, and sound effects.
 - **Monochrome Chess** — Play chess against the computer or another player,
   with highlighted legal moves, capture effects, pawn revivals, and shuffled
   chess music.
@@ -19,12 +19,12 @@ neon-inspired interface, sound effects, music controls, and session stats.
 
 - **VS Computer** — Choose an AI difficulty for Tic Tac Toe and Chess. Ludo
   supports one human player and up to five AI opponents.
-- **Local multiplayer** — Play together on one device.
-- **Online multiplayer** — Create or join a room with a six-character code.
+- **Local Multiplayer** — Play together on one device.
+- **Online Multiplayer** — Create or join a room with a six-character code.
 
 > **Multiplayer note:** Room discovery and WebRTC signaling currently use
 > browser `localStorage`. This supports multiple tabs on the same browser
-> profile and origin, but does not provide room discovery between separate
+> profile and origin but does not provide room discovery between separate
 > devices or browser profiles. A shared signaling service would be needed for
 > internet-wide matchmaking.
 
